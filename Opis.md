@@ -1,7 +1,7 @@
 2.|Općeniti opis|-
 -|-|-
-2.1|Perspektiva proizvoda|
-2.2.|Funkcije proizvoda|Funkcije proizvoda su prijava u sustav uz ograničenje da se samo nastavnik može prijaviti, definiranje modela praćenja i bodovne skale, unos studenata koji su upisali kolegij, evidenciju bodova za svakog studenta, prijedlog ocjene na temelju osvojenih bodova, ispis studenata koji su ostvarili potpis te onih koji ga nisu ostvarili.)
+2.1|Perspektiva proizvoda|EvaluationManager je softver pomoću kojega se vodi evidencija studenata koji će zamijeniti nepraktični tablični kalkulator koji se koristio do sada. Softversko rješenje je neovisno te ne predstavlja dio većeg sustava, ali će se podatci iz ISVU sustava koristiti za unos novih studenata u sustav. Za evidenciju studenata koristit će se baza podataka u koju će nastavnici evidentirati studente i njihove elemente kontinuiranog praćenja. Operacijski sustav na kojem će se izvoditi program je Linux.
+2.2.|Funkcije proizvoda|Softver EvaluationManager će imati sljedeće mogućnosti: prijava u sustav uz ograničenje da se samo nastavnik može prijaviti, definiranje modela praćenja i bodovne skale, unos studenata koji su upisali kolegij, evidenciju bodova za svakog studenta, prijedlog ocjene na temelju osvojenih bodova, ispis studenata koji su ostvarili potpis te onih koji ga nisu ostvarili.)
 
 # Funkcionalni zahtjevi
 Identifikator|Zahtjev|Obrazloženje|Način provjere|Prioritet[1-5]|Izvor/Porijeklo
